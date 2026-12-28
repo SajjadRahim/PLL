@@ -67,7 +67,7 @@
 ## المتطلبات
 
 - جهاز PS5 معدل.
-- Kstuff-NG حتى نظام 13.60. وعلى أنظمة 14.00 حتى 14.42 استعمل [kstuff-ng-fastrace](https://github.com/eymenhuda/kstuff-ng-fastrace) إلى أن تدعمها النسخة الرسمية، وإلا فلن يفتح التطبيق.
+- [Kstuff-NG 1.06](https://github.com/EchoStretch/kstuff-ng/releases/latest) أو أحدث على أنظمة 14.00 حتى 14.42، وملفه `kstuff-14xx.elf`. وحتى نظام 13.60 استعمل `kstuff.elf`.
 - ShadowMountPlus 1.7beta12 أو أحدث، وعلى أنظمة 14.x تحتاج إلى 1.7beta13a أو أحدث.
 - PT 0.28، وملفه مع التطبيق في صفحة الإصدار. هو الذي يجعل اللعبة تقرأ التعريب.
 - PS5 Payload Manager لتشغيل PT.
